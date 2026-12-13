@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="xuper_primary">#1E63FF</color>
+    <color name="xuper_input_background">#F7F8FA</color>
+    <color name="xuper_input_stroke">#E5E8EF</color>
+    <color name="xuper_text_hint">#8A8F99</color>
+</resources>
